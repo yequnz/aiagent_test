@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "game": "League of Legends",
+    "patch": "示例数据集，可自行增删改",
+    "count": 36,
+    "fields": {
+      "id": "英文唯一键",
+      "name": "中文名",
+      "en": "英文名",
+      "title": "称号",
+      "aliases": "常用别名/外号，可为空数组",
+      "positions": "常见位置：上单/打野/中单/ADC/辅助",
+      "tags": "类型：战士/坦克/法师/刺客/射手/辅助",
+      "difficulty": "上手难度：简单/中等/困难",
+      "blurb": "一句话玩法说明"
+    }
+  },
+  "heroes": [
+    {
+      "id": "garen",
+      "name": "盖伦",
+      "en": "Garen",
+      "title": "德玛西亚之力",
+      "aliases": [
+        "德玛",
+        "大宝剑"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "战士",
+        "坦克"
+      ],
+      "difficulty": "简单",
+      "blurb": "沉默加旋风斩，线上压制力强，团战前排吸收伤害。"
+    },
+    {
+      "id": "darius",
+      "name": "德莱厄斯",
+      "en": "Darius",
+      "title": "诺克萨斯之手",
+      "aliases": [
+        "诺手",
+        "断头台"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "战士"
+      ],
+      "difficulty": "简单",
+      "blurb": "血怒叠满后收割能力极强，钩子接断头台是核心连招。"
+    },
+    {
+      "id": "jax",
+      "name": "贾克斯",
+      "en": "Jax",
+      "title": "武器大师",
+      "aliases": [
+        "武器"
+      ],
+      "positions": [
+        "上单",
+        "打野"
+      ],
+      "tags": [
+        "战士"
+      ],
+      "difficulty": "中等",
+      "blurb": "反击风暴免疫普攻，单挑之王，后期装备成型后极难处理。"
+    },
+    {
+      "id": "mundo",
+      "name": "蒙多医生",
+      "en": "Dr. Mundo",
+      "title": "祖安狂人",
+      "aliases": [
+        "蒙多"
+      ],
+      "positions": [
+        "上单",
+        "打野"
+      ],
+      "tags": [
+        "坦克",
+        "战士"
+      ],
+      "difficulty": "简单",
+      "blurb": "没有蓝条、续航极高，靠被动回血和大招硬顶前排。"
+    },
+    {
+      "id": "ornn",
+      "name": "奥恩",
+      "en": "Ornn",
+      "title": "山隐之焰",
+      "aliases": [
+        "打铁"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "坦克"
+      ],
+      "difficulty": "中等",
+      "blurb": "远程开团利器，能为队友升级装备，团战价值极高。"
+    },
+    {
+      "id": "camille",
+      "name": "卡蜜尔",
+      "en": "Camille",
+      "title": "青钢影",
+      "aliases": [],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "战士",
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "钩锁位移加大招锁人，专精切入后排，操作要求高。"
+    },
+    {
+      "id": "leesin",
+      "name": "李青",
+      "en": "Lee Sin",
+      "title": "盲僧",
+      "aliases": [
+        "盲生"
+      ],
+      "positions": [
+        "打野"
+      ],
+      "tags": [
+        "战士",
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "高机动打野标杆，R闪开团是标志性操作。"
+    },
+    {
+      "id": "vi",
+      "name": "蔚",
+      "en": "Vi",
+      "title": "皮城执法官",
+      "aliases": [
+        "执法官"
+      ],
+      "positions": [
+        "打野"
+      ],
+      "tags": [
+        "战士"
+      ],
+      "difficulty": "简单",
+      "blurb": "直线突进加大招强开，节奏型打野，抓人非常直接。"
+    },
+    {
+      "id": "kindred",
+      "name": "千钰",
+      "en": "Kindred",
+      "title": "永猎双子",
+      "aliases": [
+        "千珏",
+        "羊"
+      ],
+      "positions": [
+        "打野"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "困难",
+      "blurb": "靠印记不断成长，后期输出爆炸，节奏判断要求高。"
+    },
+    {
+      "id": "xinzhao",
+      "name": "赵信",
+      "en": "Xin Zhao",
+      "title": "德邦总管",
+      "aliases": [
+        "信爷"
+      ],
+      "positions": [
+        "打野"
+      ],
+      "tags": [
+        "战士"
+      ],
+      "difficulty": "简单",
+      "blurb": "三段突进简单粗暴，前期野区压制力强。"
+    },
+    {
+      "id": "ivern",
+      "name": "艾翁",
+      "en": "Ivern",
+      "title": "翠神",
+      "aliases": [
+        "树精"
+      ],
+      "positions": [
+        "打野"
+      ],
+      "tags": [
+        "辅助",
+        "法师"
+      ],
+      "difficulty": "困难",
+      "blurb": "不击杀野怪而是解放它们，偏向辅助型打野，思路独特。"
+    },
+    {
+      "id": "ahri",
+      "name": "阿狸",
+      "en": "Ahri",
+      "title": "九尾妖狐",
+      "aliases": [
+        "狐狸"
+      ],
+      "positions": [
+        "中单"
+      ],
+      "tags": [
+        "法师",
+        "刺客"
+      ],
+      "difficulty": "中等",
+      "blurb": "魅惑控制加多段位移，风筝与追击兼备的法师。"
+    },
+    {
+      "id": "yasuo",
+      "name": "亚索",
+      "en": "Yasuo",
+      "title": "疾风剑豪",
+      "aliases": [
+        "风男",
+        "剑豪"
+      ],
+      "positions": [
+        "中单",
+        "上单"
+      ],
+      "tags": [
+        "战士",
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "风墙挡技能，靠击飞接大招，操作上限极高。"
+    },
+    {
+      "id": "zed",
+      "name": "劫",
+      "en": "Zed",
+      "title": "影流之主",
+      "aliases": [
+        "影流"
+      ],
+      "positions": [
+        "中单"
+      ],
+      "tags": [
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "影分身切入后排，一套爆发秒杀脆皮，容错率低。"
+    },
+    {
+      "id": "leblanc",
+      "name": "乐芙兰",
+      "en": "LeBlanc",
+      "title": "诡术妖姬",
+      "aliases": [
+        "妖姬"
+      ],
+      "positions": [
+        "中单"
+      ],
+      "tags": [
+        "法师",
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "幻术位移骗技能，前期单杀能力强，后期需要精准判断。"
+    },
+    {
+      "id": "syndra",
+      "name": "辛德拉",
+      "en": "Syndra",
+      "title": "暗黑元首",
+      "aliases": [
+        "球女"
+      ],
+      "positions": [
+        "中单"
+      ],
+      "tags": [
+        "法师"
+      ],
+      "difficulty": "中等",
+      "blurb": "法球连招爆发高，远程消耗与控场都不弱。"
+    },
+    {
+      "id": "akali",
+      "name": "阿卡丽",
+      "en": "Akali",
+      "title": "离群之刺",
+      "aliases": [
+        "刺"
+      ],
+      "positions": [
+        "中单",
+        "上单"
+      ],
+      "tags": [
+        "刺客"
+      ],
+      "difficulty": "困难",
+      "blurb": "烟幕隐身加多段突进，近身压制与切后排能力强。"
+    },
+    {
+      "id": "ezreal",
+      "name": "伊泽瑞尔",
+      "en": "Ezreal",
+      "title": "探险家",
+      "aliases": [
+        "EZ",
+        "伊泽"
+      ],
+      "positions": [
+        "ADC",
+        "中单"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "中等",
+      "blurb": "位移灵活，靠技能消耗与装备成长，安全输出型射手。"
+    },
+    {
+      "id": "vayne",
+      "name": "薇恩",
+      "en": "Vayne",
+      "title": "暗夜猎手",
+      "aliases": [
+        "薇恩",
+        "VN"
+      ],
+      "positions": [
+        "ADC"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "困难",
+      "blurb": "真实伤害专克坦克，走位与隐身时机决定上限。"
+    },
+    {
+      "id": "jinx",
+      "name": "金克丝",
+      "en": "Jinx",
+      "title": "暴走萝莉",
+      "aliases": [
+        "萝莉"
+      ],
+      "positions": [
+        "ADC"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "中等",
+      "blurb": "击杀后攻速暴走，团战收割能力极强，需要队友保护。"
+    },
+    {
+      "id": "caitlyn",
+      "name": "凯特琳",
+      "en": "Caitlyn",
+      "title": "皮城女警",
+      "aliases": [
+        "女警"
+      ],
+      "positions": [
+        "ADC"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "中等",
+      "blurb": "超远射程压制，陷阱控场加狙击捡人头。"
+    },
+    {
+      "id": "kaisa",
+      "name": "卡莎",
+      "en": "Kai'Sa",
+      "title": "虚空之女",
+      "aliases": [
+        "虚空"
+      ],
+      "positions": [
+        "ADC"
+      ],
+      "tags": [
+        "射手",
+        "刺客"
+      ],
+      "difficulty": "中等",
+      "blurb": "装备成型后可突进切后排，兼具射手输出与刺客机动。"
+    },
+    {
+      "id": "lucian",
+      "name": "卢锡安",
+      "en": "Lucian",
+      "title": "圣枪游侠",
+      "aliases": [
+        "圣枪"
+      ],
+      "positions": [
+        "ADC",
+        "中单"
+      ],
+      "tags": [
+        "射手"
+      ],
+      "difficulty": "中等",
+      "blurb": "双枪位移，线上压制力强，前期节奏型射手。"
+    },
+    {
+      "id": "lux",
+      "name": "拉克丝",
+      "en": "Lux",
+      "title": "光辉女郎",
+      "aliases": [
+        "光辉",
+        "光源"
+      ],
+      "positions": [
+        "中单",
+        "辅助"
+      ],
+      "tags": [
+        "法师",
+        "辅助"
+      ],
+      "difficulty": "简单",
+      "blurb": "远程消耗加光墙控制，大招远程清场，新手上手友好。"
+    },
+    {
+      "id": "thresh",
+      "name": "锤石",
+      "en": "Thresh",
+      "title": "魂锁典狱长",
+      "aliases": [
+        "典狱长"
+      ],
+      "positions": [
+        "辅助"
+      ],
+      "tags": [
+        "辅助",
+        "坦克"
+      ],
+      "difficulty": "困难",
+      "blurb": "钩子开团加灯笼救人，辅助位置的标杆英雄。"
+    },
+    {
+      "id": "nami",
+      "name": "娜美",
+      "en": "Nami",
+      "title": "唤潮鲛姬",
+      "aliases": [
+        "鲛姬"
+      ],
+      "positions": [
+        "辅助"
+      ],
+      "tags": [
+        "辅助",
+        "法师"
+      ],
+      "difficulty": "中等",
+      "blurb": "治疗与团控兼备，大招可以扭转团战走向。"
+    },
+    {
+      "id": "rakan",
+      "name": "洛",
+      "en": "Rakan",
+      "title": "幻翎",
+      "aliases": [],
+      "positions": [
+        "辅助"
+      ],
+      "tags": [
+        "辅助"
+      ],
+      "difficulty": "中等",
+      "blurb": "高机动进场开团，配合霞有额外联动效果。"
+    },
+    {
+      "id": "braum",
+      "name": "布隆",
+      "en": "Braum",
+      "title": "弗雷尔卓德之心",
+      "aliases": [
+        "布隆大叔"
+      ],
+      "positions": [
+        "辅助"
+      ],
+      "tags": [
+        "辅助",
+        "坦克"
+      ],
+      "difficulty": "中等",
+      "blurb": "盾牌格挡加群体控制，典型保护型坦克辅助。"
+    },
+    {
+      "id": "pyke",
+      "name": "派克",
+      "en": "Pyke",
+      "title": "血港鬼影",
+      "aliases": [
+        "鬼影"
+      ],
+      "positions": [
+        "辅助"
+      ],
+      "tags": [
+        "辅助",
+        "刺客"
+      ],
+      "difficulty": "中等",
+      "blurb": "钩子收割型辅助，击杀后与队友共享赏金。"
+    },
+    {
+      "id": "ryze",
+      "name": "瑞兹",
+      "en": "Ryze",
+      "title": "符文法师",
+      "aliases": [
+        "符文"
+      ],
+      "positions": [
+        "中单",
+        "上单"
+      ],
+      "tags": [
+        "法师"
+      ],
+      "difficulty": "困难",
+      "blurb": "连招爆发高，大招可传送支援，老牌法系中单。"
+    },
+    {
+      "id": "teemo",
+      "name": "提莫",
+      "en": "Teemo",
+      "title": "迅捷斥候",
+      "aliases": [
+        "蘑菇",
+        "小提莫"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "射手",
+        "法师"
+      ],
+      "difficulty": "简单",
+      "blurb": "种蘑菇控视野，被动致盲，游击骚扰型打法。"
+    },
+    {
+      "id": "tryndamere",
+      "name": "泰达米尔",
+      "en": "Tryndamere",
+      "title": "蛮族之王",
+      "aliases": [
+        "蛮王"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "战士"
+      ],
+      "difficulty": "简单",
+      "blurb": "大招五秒不死，单带与越塔强杀能力突出。"
+    },
+    {
+      "id": "nasus",
+      "name": "内瑟斯",
+      "en": "Nasus",
+      "title": "沙漠死神",
+      "aliases": [
+        "狗头",
+        "内瑟斯"
+      ],
+      "positions": [
+        "上单"
+      ],
+      "tags": [
+        "战士",
+        "坦克"
+      ],
+      "difficulty": "简单",
+      "blurb": "靠补刀叠伤害，越到后期越强，一锤定音型英雄。"
+    },
+    {
+      "id": "poppy",
+      "name": "波比",
+      "en": "Poppy",
+      "title": "圣锤之毅",
+      "aliases": [
+        "圣锤"
+      ],
+      "positions": [
+        "上单",
+        "辅助"
+      ],
+      "tags": [
+        "坦克",
+        "战士"
+      ],
+      "difficulty": "中等",
+      "blurb": "盾牌突进可拦截位移，抗压能力强，适合硬碰硬。"
+    },
+    {
+      "id": "annie",
+      "name": "安妮",
+      "en": "Annie",
+      "title": "黑暗之女",
+      "aliases": [
+        "火女"
+      ],
+      "positions": [
+        "中单",
+        "辅助"
+      ],
+      "tags": [
+        "法师"
+      ],
+      "difficulty": "简单",
+      "blurb": "叠够眩晕被动后一套爆发极高，新手友好型法师。"
+    },
+    {
+      "id": "katarina",
+      "name": "卡特琳娜",
+      "en": "Katarina",
+      "title": "不祥之刃",
+      "aliases": [
+        "卡特"
+      ],
+      "positions": [
+        "中单"
+      ],
+      "tags": [
+        "刺客",
+        "法师"
+      ],
+      "difficulty": "困难",
+      "blurb": "击杀重置技能，团战滚雪球能力极强，进场时机是关键。"
+    }
+  ]
+}

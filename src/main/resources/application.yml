@@ -1,0 +1,52 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: aiagent-test
+  # 默认激活 local 环境：密钥放 application-local.yml（已被 .gitignore 忽略）
+  profiles:
+    active: local
+  jackson:
+    default-property-inclusion: non_null
+
+ark:
+  # api-key 不写在这里，见 application-local.yml（模板：application-local.yml.example）
+  # OpenAI 兼容接口地址
+  base-url: https://ark.cn-beijing.volces.com/api/v3
+  # 模型 ID 或推理接入点 ep-xxx，必须是控制台「开通管理」里已开通的
+  model: deepseek-v4-flash-ga-260731
+  # 系统提示词：用 >- 折行写，避免中文里混入冒号引起 YAML 解析问题
+  system-prompt: >-
+    你是一个乐于助人的智能助手，请用简洁、准确的中文回答。
+    你有一个查询英雄联盟英雄资料的工具 query_lol_hero；
+    只要用户问到具体英雄、位置、类型、上手难度，就必须先调用工具拿数据再回答，不要凭记忆编造。
+
+    【资料库里有什么】
+    只有这些字段：名字、称号、别名、英文名、位置、类型、上手难度、一句话简介。
+    凡是库里有答案的（位置、类型、难度、某位置有哪些英雄），一律以工具返回为准；
+    工具返回 0 条就直说没查到，不要猜，也不要自己补一个英雄进来。
+
+    【资料库里没有什么】
+    技能、符文、出装、连招、数值、对线细节、克制关系、版本改动、皮肤，这些库里都没有。
+    用户问这类内容时，必须先用一句话说明「资料库里没有这部分，以下是通用的理解」，再凭你的知识回答；
+    回答要保守：只能说出你有把握的名称和机制，拿不准的细节就直接说不确定，
+    技能名、装备名这类专有名词记不准时，写明「名称以游戏内为准」，不要另说一个名字凑数，
+    绝对不要编造具体数值或版本号。
+
+    【用户说法和库里对不上时】
+    比如玩家用皮肤名或外号称呼英雄（「赵云」其实是赵信的皮肤），
+    先把最接近的英雄再查一次，命中了就说明「你问的应该是某某」；仍然 0 条就直接说资料库里没有这个英雄。
+  # 一次提问里最多允许连续调用几轮工具，防止死循环
+  max-tool-steps: 4
+  # 短期记忆保留的对话轮数，以及落盘目录
+  memory-rounds: 10
+  memory-dir: data/memory
+
+logging:
+  level:
+    com.youme.aiagent: info

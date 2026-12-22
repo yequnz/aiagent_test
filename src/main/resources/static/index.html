@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Agent 演练场</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+    <aside class="panel">
+        <div class="brand">
+            <div class="logo">L</div>
+            <div class="brand-text">
+                <h1 id="brand-title">AI Agent 演练场</h1>
+                <p id="status"><span class="dot"></span>连接中…</p>
+            </div>
+        </div>
+
+        <section class="card" id="conv-card">
+            <header>
+                <h2>对话</h2>
+                <button id="new-chat" class="ghost primary" title="开启一个新对话">＋ 新建</button>
+            </header>
+            <ul id="conv-list" class="convs"></ul>
+        </section>
+
+        <section class="card" id="memory-card">
+            <header>
+                <h2>记忆<span class="tag">跨对话</span></h2>
+                <div class="mem-actions">
+                    <button id="forget-facts" class="ghost" title="忘掉跨对话的长期记忆（称呼/喜好等）">忘记</button>
+                    <button id="clear-memory" class="ghost" title="只清空本对话的上下文">清空</button>
+                </div>
+            </header>
+            <ul id="facts" class="facts">
+                <li class="empty">还没有记住你的信息</li>
+            </ul>
+            <p class="tip" id="memory-tip">新建对话也认得出你：试着说「我叫小明，我住在深圳」</p>
+        </section>
+
+        <section class="card">
+            <header><h2>当前模式</h2></header>
+            <ul class="about" id="about">
+                <li>加载中…</li>
+            </ul>
+        </section>
+
+        <footer class="panel-foot" id="foot">三种模式共用一套后端</footer>
+    </aside>
+
+    <main class="chat">
+        <nav class="tabs" id="tabs">
+            <button type="button" data-mode="simple">简单对话</button>
+            <button type="button" data-mode="memory">带记忆</button>
+            <button type="button" data-mode="hero">英雄查询</button>
+            <span class="tabs-note" id="tabs-note"></span>
+        </nav>
+
+        <div class="messages" id="messages"></div>
+
+        <div class="chips" id="chips"></div>
+
+        <form class="composer" id="composer">
+            <textarea id="input" rows="1" placeholder="随便问"></textarea>
+            <button type="submit" id="send">发送</button>
+        </form>
+        <p class="hint">Enter 发送，Shift + Enter 换行</p>
+    </main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
